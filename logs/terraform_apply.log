@@ -1,0 +1,8 @@
+[2025-10-27T16:49:08.696127Z] [WARN] Outputs written to file
+[2025-10-27T16:49:28.696127Z] [WARN] Outputs written to file
+[2025-10-27T16:49:48.696127Z] [INFO] Creating EKS cluster (simulated)
+[2025-10-27T16:50:08.696127Z] [WARN] Terraform plan: create 3 resources
+[2025-10-27T16:50:28.696127Z] [INFO] Outputs written to file
+[2025-10-27T16:50:48.696127Z] [INFO] Outputs written to file
+[2025-10-27T16:51:08.696127Z] [INFO] Terraform plan: create 3 resources
+[2025-10-27T16:51:28.696127Z] [WARN] Outputs written to file
